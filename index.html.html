@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee House</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f5f0eb;
+            color:#333;
+        }
+
+        header{
+            background:#4b2e2e;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            background:#6f4e37;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:15px;
+            font-weight:bold;
+        }
+
+        .hero{
+            height:500px;
+            background:url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1600") no-repeat center center/cover;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            color:white;
+            text-align:center;
+        }
+
+        .hero h1{
+            font-size:55px;
+            background:rgba(0,0,0,0.5);
+            padding:20px;
+            border-radius:10px;
+        }
+
+        .about{
+            padding:50px;
+            text-align:center;
+        }
+
+        .menu{
+            padding:50px;
+            background:#fff;
+        }
+
+        .menu h2{
+            text-align:center;
+            margin-bottom:30px;
+        }
+
+        .menu-items{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            background:#f8f8f8;
+            width:250px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.2);
+            text-align:center;
+        }
+
+        .card img{
+            width:100%;
+            border-radius:10px;
+        }
+
+        .card h3{
+            margin:15px 0;
+        }
+
+        .contact{
+            padding:50px;
+            text-align:center;
+        }
+
+        footer{
+            background:#4b2e2e;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        button{
+            background:#6f4e37;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#4b2e2e;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>☕ Coffee House</h1>
+    <p>Fresh Coffee | Fresh Mood</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Menu</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Enjoy the Best Coffee in Town</h1>
+</section>
+
+<section class="about">
+    <h2>About Us</h2>
+    <br>
+    <p>
+        Welcome to Coffee House. We serve premium coffee made from
+        freshly roasted beans with love and passion.
+    </p>
+</section>
+
+<section class="menu">
+
+    <h2>Our Menu</h2>
+
+    <div class="menu-items">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=500" alt="">
+            <h3>Cappuccino</h3>
+            <p>₹180</p>
+            <br>
+            <button>Order Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="">
+            <h3>Latte</h3>
+            <p>₹220</p>
+            <br>
+            <button>Order Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1494314671902-399b18174975?w=500" alt="">
+            <h3>Espresso</h3>
+            <p>₹150</p>
+            <br>
+            <button>Order Now</button>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact">
+    <h2>Contact Us</h2>
+    <br>
+    <p>📍 Main Street, Your City</p>
+    <p>📞 +91 9876543210</p>
+    <p>✉ coffeehouse@email.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Coffee House. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
